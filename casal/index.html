@@ -52,7 +52,7 @@ fbq('init','1146778917989082');fbq('track','PageView');fbq('track','ViewContent'
     <p class="sub">Cada um lança o que pagou, pelo celular. A planilha divide as despesas do casal e mostra o acerto do mês, sem vocês fazerem conta.</p></div>
     <div class="f"><div class="tela"><img src="img/resumo.png" width="1104" height="890" alt="Tela da planilha: Léo paga para Bia R$ 602,27. Abaixo, quanto cada um pagou, a parte de cada um, a renda e o que sobrou no mês."></div>
     <p class="leg">Tela da planilha, com nomes e valores fictícios.</p></div>
-    <div><p class="preco">A partir de <b>R$ 29,90</b></p><a class="bt" href="#planos">Ver os dois planos</a>
+    <div><p class="preco">A partir de <b>R$ 29,90</b></p><p style="margin:2px 0 12px;font-size:16px">Básico R$&nbsp;29,90 · Completo R$&nbsp;49,90</p><a class="bt" href="#planos">Escolher minha versão</a>
     <p class="leg">Pagamento único. Arquivos para baixar, para Google Planilhas e Excel.</p></div>
   </div>
 </div></header>
@@ -83,7 +83,7 @@ fbq('init','1146778917989082');fbq('track','PageView');fbq('track','ViewContent'
 </div></section>
 
 <section style="background:var(--suave)"><div class="w">
-  <h2>No plano completo, mais 3 planilhas</h2><p>Cada uma é um arquivo separado. Usem só as que fizerem sentido para vocês.</p>
+  <h2>Na versão completa, mais 3 planilhas</h2><p>Cada uma é um arquivo separado. Usem só as que fizerem sentido para vocês.</p>
   <div class="ext">
     <div><h3>Contas fixas do mês</h3><p>Até 30 contas, com vencimento, quem paga e o que ainda está em aberto.</p><div class="tela"><img loading="lazy" src="img/contas-fixas.png" width="1296" height="920" alt="Contas fixas do mês com situação paga ou em aberto"></div></div>
     <div><h3>Faturas e parcelas do cartão</h3><p>Até 6 cartões. Você lança a compra e a planilha espalha as parcelas pelas faturas seguintes.</p><div class="larga tela" tabindex="0"><img loading="lazy" src="img/cartao.png" width="1694" height="956" alt="Faturas por mês e por cartão, somando as parcelas lançadas"></div><p class="leg">Arraste para o lado para ver tudo.</p></div>
@@ -93,7 +93,7 @@ fbq('init','1146778917989082');fbq('track','PageView');fbq('track','ViewContent'
 </div></section>
 
 <section id="planos"><div class="w">
-  <h2>Escolha o plano</h2>
+  <h2>Escolha a versão</h2>
   <div class="planos">
     <div class="pl c"><h3>Completo</h3><div class="v">R$ 49,90</div><div>pagamento único</div>
       <ul><li>Tudo do Básico</li><li>Planilha de contas fixas do mês</li><li>Planilha de faturas e parcelas do cartão</li><li>Planilha de metas e viagens</li><li>Guia das 3 extras em PDF, com 5 páginas</li><li>Um exemplo preenchido de cada planilha</li></ul>
@@ -128,5 +128,6 @@ fbq('init','1146778917989082');fbq('track','PageView');fbq('track','ViewContent'
   <p>Google Planilhas e Excel são marcas dos seus donos. Este produto não tem ligação com o Google nem com a Microsoft.</p>
   <p>Esta página usa o pixel da Meta, que grava cookies para medir visitas e compras vindas dos anúncios.</p>
 </div></footer>
+<style>.fixa{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #0002;box-shadow:0 -4px 16px #0001}.fixa b{font-size:16px;line-height:1.2;color:#1b1b2b}.fixa a{background:#2B1B24;color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:13px 20px;border-radius:12px;white-space:nowrap}@media(max-width:859px){.fixa.on{display:flex}}</style><div class="fixa" id="fixa"><b>A partir de R$&nbsp;29,90</b><a href="#planos">Escolher versão</a></div><script>(function(){var b=document.getElementById("fixa"),v={h:1,c:0};if(!("IntersectionObserver" in window))return;function o(q,k){new IntersectionObserver(function(e){v[k]=e[e.length-1].isIntersecting;b.classList.toggle("on",!v.h&&!v.c)}).observe(document.querySelector(q))}o("header.topo","h");o("#planos","c")})();</script>
 </body>
 </html>
